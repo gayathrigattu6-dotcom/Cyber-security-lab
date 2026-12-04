@@ -1,0 +1,20 @@
+
+LOGIN ATTEMPT CONTROL SYSTEM
+============================
+
+Test Case 1: Successful Login
+Expected Result: Login Successful
+
+Test Case 2: Incorrect Password
+Expected Result: Login Failed
+
+Test Case 3: Five Failed Login Attempts
+Expected Result: Account Locked
+
+Test Case 4: Lockout Duration
+Expected Result: 15 Minutes
+
+Test Case 5: Account Lockout Logging
+Expected Result: Lockout Event Recorded
+
+Test Status: Test Cases Prepared
